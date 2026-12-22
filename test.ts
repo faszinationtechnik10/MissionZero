@@ -1,6 +1,0 @@
-rgbMatrix8x8.starten(DigitalPin.P0)
-rgbMatrix8x8.helligkeitSetzen(32)
-rgbMatrix8x8.zeileSetzen(1, 0xff0000, 0x00ff00, 0x0000ff, 0, 0, 0, 0, 0xffffff)
-rgbMatrix8x8.pixelSetzen(8, rgbMatrix8x8.rgb(255, 0, 255))
-rgbMatrix8x8.pixelSetzen(63, rgbMatrix8x8.rgb(0, 255, 255))
-rgbMatrix8x8.anzeigen()
