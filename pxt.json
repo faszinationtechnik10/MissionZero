@@ -1,0 +1,21 @@
+{
+    "name": "rgbmatrix8x8",
+    "version": "0.0.1",
+    "description": "RGB 8x8 matrix for micro:bit and NeoPixel",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "neopixel": "github:microsoft/pxt-neopixel#v0.7.7"
+    },
+    "files": [
+        "README.md",
+        "matrix.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ]
+}
